@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Daily PMP Coaching feed.
+  Buttondown watches this file and emails subscribers when a NEW <item> appears.
+  Rules that matter:
+    - Newest item goes FIRST, directly below <description> (before older items).
+    - Every <item> must have a UNIQUE <guid> — that is how Buttondown knows it's new.
+      Use the date in the guid (e.g. pmp-2026-08-10) so no two days collide.
+    - Put the coaching copy inside <description> wrapped in <![CDATA[ ... ]]> so HTML is allowed.
+  Replace YOUR_USERNAME below with your GitHub username. The example item can be deleted
+  once the daily task is publishing real ones.
+-->
+<rss version="2.0">
+  <channel>
+    <title>Daily PMP Coaching</title>
+    <link>https://YOUR_USERNAME.github.io/pmp-toolkit/</link>
+    <description>One short PMP coaching tip each weekday morning.</description>
+    <language>en-gb</language>
+
+    <!-- ▼ NEWEST ITEM FIRST ▼ -->
+    <item>
+      <title>People · Manage conflicts</title>
+      <link>https://YOUR_USERNAME.github.io/pmp-toolkit/#PE-2</link>
+      <guid isPermaLink="false">pmp-2026-08-10</guid>
+      <pubDate>Mon, 10 Aug 2026 08:15:00 +0100</pubDate>
+      <description><![CDATA[
+        <p><strong>Today's tip — Manage conflicts.</strong></p>
+        <p>Separate the position from the interest. People rarely disagree about
+        what they actually need — surface the real constraint and most conflicts
+        shrink to something both sides can accept.</p>
+        <p><a href="https://YOUR_USERNAME.github.io/pmp-toolkit/#PE-2">Open the toolkit →</a></p>
+      ]]></description>
+    </item>
+    <!-- Older items sit below this line, most-recent-first. -->
+
+  </channel>
+</rss>
